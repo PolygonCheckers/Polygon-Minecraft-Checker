@@ -26,3 +26,4 @@ Polygon's Minecraft account checker. Validates email:pass combos (Mojang, Micros
 6. Run: `python mcchecker.py`
 
 Dependencies are listed in `requirements.txt`
+![GUI](https://i.ibb.co/1tytYkTL/image.png)
